@@ -1,0 +1,121 @@
+.minigameContainer {
+    text-align: center;
+    padding: 20px;
+  }
+  
+  .house {
+    margin-top: 20px;
+  }
+  
+  .roofContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0; 
+  }
+  
+  .triangle {
+    width: 180px; 
+    height: 100px; 
+    background-color: #d83030; 
+    cursor: pointer;
+    opacity: 0.5;
+    clip-path: polygon(50% 50%, 100% 100%, 0% 100%); 
+    border: 2px solid black; 
+  }
+  
+  .triangle.left {
+    transform: rotate(0); 
+    clip-path: polygon(100% 0, 0% 100%, 100% 100%);
+
+  }
+  
+  .triangle.right {
+    transform: rotate(0);
+    clip-path: polygon(0 0, 0% 100%, 100% 100%);
+
+  }
+
+  .triangle.notPassed {
+    border: 2px solid black;
+  }
+
+  .triangle.passed {
+    border:5px #d83030 solid;
+    opacity: 1;
+  }
+
+  .window {
+    width: 300px;
+    height: 60px;
+    background-color: #90caf9;
+    margin: 0 auto;
+    opacity: 0.5;
+    border: 2px solid black;
+    cursor: pointer;
+    box-sizing: border-box; 
+  }
+  
+  .window.notPassed {
+    border: 2px solid black;
+  }
+  
+  .window.passed {
+    border: 2px rgb(255, 123, 0) solid;
+    opacity: 1;
+  }
+  
+  /* Ściany */
+  .wallsContainer {
+    display: flex;
+    justify-content: center;
+    gap: 0px;
+  }
+  
+  .wall {
+    width: 100px;
+    height: 100px;
+    background-color: #ffe0b2;
+    opacity: 0.5;
+    border: 2px solid black;
+    cursor: pointer;
+    box-sizing: border-box; 
+  }
+  
+  .wall.notPassed {
+    border: 2px solid black;
+  }
+  
+  .wall.passed {
+    border:none;
+    opacity: 1;
+  }
+  
+  .door {
+    z-index: 100;
+    width: 60px;
+    height: 80px;
+    background-color: #795548;
+    margin: 10px auto;
+    opacity: 0.5;
+    border: 3px solid black;
+    cursor: pointer;
+    box-sizing: border-box; 
+    position: relative; 
+    z-index: 2; 
+  }
+  
+  .door.notPassed {
+    border: 2px solid black;
+  }
+  
+  .door.passed {
+    opacity: 1;
+  }
+
+  .successMessage {
+    margin-top: 20px;
+    font-size: 18px;
+    color: #4caf50;
+  }
+  

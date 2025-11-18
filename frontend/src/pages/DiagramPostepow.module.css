@@ -1,0 +1,27 @@
+.diagramContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px 0;
+  }
+  
+  .canvas {
+    border: 1px solid #ccc;
+    margin-top: 20px;
+  }
+  
+  .legend {
+    margin-top: 10px;
+    font-size: 14px;
+  }
+  
+  .legend ul {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+  }
+  
+  .legend ul li {
+    margin: 5px 0;
+  }
+  

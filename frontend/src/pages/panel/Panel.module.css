@@ -1,0 +1,65 @@
+.panelHeader {
+    text-align: center; 
+    margin-bottom: 20px; 
+}
+
+.linkList {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 30px 0;
+}
+
+.linkItem {
+    width: 150px;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid salmon;
+    border-radius: 12px;
+    transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease;
+    cursor: pointer; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    background-color: white;
+}
+
+.linkItem a {
+    width: 100%; 
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: salmon;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.linkItem:hover {
+    background-color: salmon; 
+    color: white; 
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2); 
+    transform: translateY(-5px);
+}
+
+.linkItem:hover a {
+    color: white;
+}
+
+.returnLink {
+    margin-bottom: 20px;
+    font-size: 18px;
+    color: salmon; 
+    text-decoration: none;
+    text-align: center; 
+}
+
+.returnLink a {
+    text-decoration: none;
+    color: inherit; 
+}
+
+.returnLink a:hover {
+    color: rgb(255, 157, 147); 
+}

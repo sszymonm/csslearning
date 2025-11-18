@@ -1,0 +1,97 @@
+.rankingTable {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+}
+
+.rankingTable th,
+.rankingTable td {
+  border: 1px solid #ddd;
+  text-align: center;
+  padding: 12px;
+  font-size: 1.3rem;
+}
+
+.rankingTable th {
+  background-color: #f4f4f4;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.rankingTable tr {
+    background-color: #ececec;
+  }
+
+.rankingTable tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.rankingTable tr:hover {
+  background-color: #f1f1f1;
+}
+
+.highlightRow {
+  background-color: #fffacd !important; 
+}
+
+.progressCircle {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #e0e0e0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #333;
+  position: relative;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+  cursor: pointer;
+}
+
+.circle:hover {
+  background-color: #007bff;
+  color: white;
+  transform: scale(1.1);
+}
+
+.circle::after {
+  content: attr(title);
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #333;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 0.8rem;
+  white-space: nowrap;
+  display: none;
+}
+
+.circle:hover::after {
+  display: block;
+}
+
+.hexagon {
+  width: 50px;
+  height: 50px;
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+  margin: 0 auto;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.hexagon:hover {
+  transform: scale(1.2);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}

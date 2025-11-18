@@ -1,0 +1,102 @@
+.backLink{
+  text-align: center;
+}
+
+.backLink a{
+  color: salmon;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.2rem;
+  transition: color 0.3s ease, text-decoration 0.3s ease;
+  text-align: center;
+}
+
+.backLink a:hover{
+    color: rgb(253, 157, 147);
+}
+
+.gridContainer {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 30px;
+    justify-items: center;;
+    margin: 40px 0;
+    width: 50%;
+    margin-left:auto;
+    margin-right: auto;
+  }
+  
+  .gridItem {
+    width: 130px;
+    height: 130px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid salmon;
+    border-radius: 12px;
+    transition: background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease;
+    cursor: pointer;
+    background-color: white;
+    text-align: center;
+    font-size: 60px;
+    font-weight: bold;
+  }
+  
+  .gridItem a {
+    display: block;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+    color: salmon;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .gridItem:hover {
+    background-color: salmon;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    transform: translateY(-5px);
+  }
+  
+  .gridItem:hover a {
+    color: white;
+  }
+
+.gridItem.open {
+  border: 2px solid salmon;
+  background-color: white;
+  color: salmon;
+}
+
+.gridItem.passed {
+  border: 2px solid #28a745; 
+  background-color: #e8f5e9; 
+  color: #28a745;
+}
+
+.gridItem.closed {
+  border: 2px solid #dc3545; 
+  background-color: #f8d7da; 
+  color: #dc3545;
+}
+
+.gridItem:hover {
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  transform: translateY(-5px);
+}
+
+.gridItem.open:hover {
+  background-color: salmon;
+  color: white;
+}
+
+.gridItem.passed:hover {
+  background-color: #28a745;
+  color: white;
+}
+
+.gridItem.closed:hover {
+  background-color: #dc3545;
+  color: white;
+}

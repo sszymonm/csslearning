@@ -1,0 +1,140 @@
+.uploadContainer {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 10px;
+    background-color: #ffffff;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+  
+  h2 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+  .avatarPreview {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+  
+  .profileImage {
+    border-radius: 50%;
+    border: 3px solid #007bff;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+  }
+  
+  .profileImage:hover {
+    transform: scale(1.05);
+  }
+  
+  .dropZone {
+    border: 2px dashed #007bff;
+    border-radius: 10px;
+    padding: 20px;
+    background-color: #eef6ff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .dropZone p {
+    color: #007bff;
+    font-weight: bold;
+  }
+  
+  .dropZone:hover {
+    background-color: #dceeff;
+  }
+  
+  .fileInputLabel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 200px; 
+    height: 200px;
+    margin: 20px auto;
+    border: 2px dashed #007bff;
+    border-radius: 10px;
+    background-color: #eef6ff;
+    cursor: pointer;
+    color: #007bff;
+    font-weight: bold;
+    text-align: center;
+    transition: background-color 0.3s ease;
+  }
+  
+  .fileInputLabel:hover {
+    background-color: #dceeff;
+  }
+
+  .dragging {
+    background-color: #cce4ff;
+    border-color: #0056b3;
+  }
+
+  .fileInput {
+    position: absolute;
+    width: 1px;  
+    height: 1px;
+    opacity: 0;
+    overflow: hidden;
+    z-index: -1;
+  }
+  
+  
+  
+  .submitButton,
+  .deleteButton {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .submitButton:hover {
+    background-color: #0056b3;
+  }
+  
+  .deleteButton {
+    background-color: #dc3545;
+  }
+  
+  .deleteButton:hover {
+    background-color: #c82333;
+  }
+  
+  .message {
+    margin-top: 20px;
+    font-size: 16px;
+    color: #28a745;
+  }
+  
+  .errorMessage {
+    color: #dc3545;
+    font-weight: bold;
+    margin-top: 20px;
+  }
+  
+  .backLink {
+    display: inline-block;
+    margin-top: 20px;
+    color: #007bff;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+  }
+  
+  .backLink:hover {
+    text-decoration: underline;
+  }
+  

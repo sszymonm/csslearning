@@ -1,0 +1,79 @@
+/* Kontener główny dla sekcji Theory */
+.theoryContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  /* Styl dla elementów listy (kółka) */
+  .theoryItem {
+    display: flex;
+    flex-direction: column;   /* <-- Ustawiamy układ w kolumnie */
+    align-items: center;      /* <-- Wyśrodkuj w poziomie */
+    justify-content: center;  /* <-- Wyśrodkuj w pionie */
+    width: 100px;
+    height: 100px;
+    border: 2px solid #ff725e;
+    border-radius: 50%;
+    font-size: 24px;
+    color: #ff725e;
+    font-weight: bold;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    cursor: pointer;
+    text-align: center;       /* Dodatkowe wyrównanie tekstu */
+    line-height: 1.2;         /* Nieco mniejsza interlinia, by tekst lepiej się mieścił */
+  }
+  
+  /* Dodanie efektu po najechaniu myszą */
+  .theoryItem:hover {
+    background-color: #ff725e;
+    color: white;
+  }
+  
+  /* Styl dla listy - wyśrodkowanie */
+  ul.theoryList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+  }
+  
+  /* Styl dla aktywności `open` */
+.theoryItem.open {
+  border: 2px solid #ff725e;
+  color: #ff725e;
+}
+
+/* Styl dla aktywności `passed` */
+.theoryItem.passed {
+  border: 2px solid #28a745; /* Zielona obwódka */
+  color: #28a745; /* Zielony tekst */
+}
+
+/* Styl dla aktywności `closed` */
+.theoryItem.closed {
+  border: 2px solid #dc3545; /* Czerwona obwódka */
+  color: #dc3545; /* Czerwony tekst */
+}
+
+/* Efekty po najechaniu myszą */
+.theoryItem.open:hover {
+  background-color: #ff725e;
+  color: white;
+}
+
+.theoryItem.passed:hover {
+  background-color: #28a745;
+  color: white;
+}
+
+.theoryItem.closed:hover {
+  background-color: #dc3545;
+  color: white;
+}
